@@ -1,0 +1,498 @@
+
+.mic-navbar {
+  background: #1a1a1a;
+  border-radius: 10px 0 0 0;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.mic-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.mic-logo  {
+
+  background-color: red;
+  width: 90px;
+  height: 100%;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.mic-menu-desktop {
+  display: none;
+  gap: 32px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+@media (min-width: 992px) {
+  .mic-menu-desktop {
+    display: flex;
+  }
+}
+
+.mic-dropdown {
+  color: white;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 0;
+}
+
+.mic-dropdown::after {
+  content: '▼';
+  font-size: 10px;
+  margin-left: 6px;
+  opacity: 0.7;
+}
+
+.mic-dropdown:hover {
+  color: #ff5000;
+}
+
+
+.mic-right-desktop {
+  display: none;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+@media (min-width: 992px) {
+  .mic-right-desktop {
+    display: flex;
+  }
+}
+
+.mic-icon-link {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.9;
+}
+
+.mic-icon-link:hover {
+  color: #ff5000;
+  opacity: 1;
+}
+
+.mic-lang-select {
+  background: transparent;
+  color: white;
+  background-color: #0000001e;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.mic-lang-select:focus {
+  outline: none;
+}
+
+.mic-signin-btn {
+  background: #ff5000;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.mic-signin-btn:hover {
+  background: #e64500;
+  transform: scale(1.05);
+}
+
+
+.mic-mobile-toggle {
+  display: block;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (min-width: 992px) {
+  .mic-mobile-toggle {
+    display: none;
+  }
+}
+
+/* Mobile Menu  */
+.mic-mobile-menu {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #111;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.mic-mobile-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.mic-signin-btn.mobile {
+  display: inline-block;
+  padding: 14px 40px;
+  font-size: 16px;
+}
+
+.mic-mobile-links a {
+  display: block;
+  color: white;
+  padding: 16px 0;
+  font-size: 18px;
+  text-decoration: none;
+  border-bottom: 1px solid #333;
+}
+
+.mic-mobile-links a:hover {
+  color: #ff5000;
+  padding-left: 10px;
+  transition: all 0.3s;
+}
+
+.mic-mobile-bottom {
+  margin-top: auto;
+  padding: 20px 0;
+}
+
+.mic-lang-select.full {
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  border-radius: 8px;
+}
+
+/* Dropdown Enhancements */
+.mic-dropdown-wrapper {
+  position: relative;
+}
+
+.mic-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  min-width: 200px;
+  z-index: 1001;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.mic-dropdown-menu.simple {
+  left: 0;
+  min-width: 180px;
+}
+
+.mic-dropdown-item {
+  display: block;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 1px solid #333;
+}
+
+.mic-dropdown-item:hover {
+  background: #ff5000;
+  color: white;
+}
+
+.mic-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+/* Mega Menu for Categories */
+.mic-mega-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.mic-mega-item {
+  display: block;
+  color: white;
+  padding: 10px 16px;
+  text-decoration: none;
+  font-size: 13px;
+  border-right: 1px solid #333;
+}
+
+.mic-mega-item:hover {
+  background: #ff5000;
+}
+
+.mic-mega-item:nth-child(4n) {
+  border-right: none;
+}
+
+/* Show on hover */
+.mic-dropdown-wrapper:hover .mic-dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile Dropdowns */
+.mic-mobile-dropdown {
+  margin-bottom: 10px;
+}
+
+.mic-mobile-dropdown-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  padding: 16px 0;
+  font-size: 18px;
+  text-align: left;
+  cursor: pointer;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mic-mobile-dropdown-content {
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+.mic-mobile-dropdown-content a {
+  display: block;
+  color: #ccc;
+  padding: 8px 0;
+  font-size: 16px;
+  text-decoration: none;
+  border-bottom: 1px solid #444;
+}
+
+.mic-mobile-dropdown-content a:hover {
+  color: #ff5000;
+}
+
+/* New Auth Dropdown - Exact Match */
+.mic-auth-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 380px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+  margin-top: 10px;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.mic-auth-content {
+  padding: 28px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.mic-auth-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.mic-auth-btn.red {
+  background: #ff5000;
+  color: white;
+}
+
+.mic-auth-btn.white {
+  background: white;
+  color: #ff5000;
+  border: 2px solid #ff5000;
+}
+
+.mic-or-divider {
+  margin: 24px 0 20px;
+  color: #999;
+  position: relative;
+}
+
+.mic-or-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0; right: 0;
+  height: 1px;
+  background: #eee;
+}
+
+.mic-or-divider::after {
+  content: 'Or';
+  background: white;
+  padding: 0 15px;
+  font-size: 13px;
+}
+
+.mic-social-login {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.mic-social-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.mic-social-btn.facebook { background: #1877F2; }
+.mic-social-btn.linkedin { background: #0A66C2; }
+.mic-social-btn.twitter { background: #000000; }
+.mic-social-btn.google { background: #fff; color: #333; border: 1px solid #ddd; }
+
+.mic-legal-text {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #666;
+  margin-top: 20px;
+}
+
+.mic-legal-text a {
+  color: #ff5000;
+  text-decoration: underline;
+}
+
+/* Logged In Styles */
+.mic-myaccount-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+ 
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+.mic-avatar {
+  width: 56px;
+  height: 56px;
+  background: #ff5000;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.mic-username { font-weight: bold; font-size: 16px; }
+.mic-manage-account { font-size: 13px; color: #ff5000; }
+
+.mic-myaccount-links a {
+  display: block;
+  padding: 12px 0;
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.mic-myaccount-links a:hover { color: #ff5000; }
+
+.mic-logout-btn {
+  display: block;
+  margin-top: 20px;
+  color: #ff5000;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.mic-logout-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #ff5000;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mic-logout-btn:hover {
+  background: #e64500;
+}
+
+.mobile-user-section {
+  padding: 30px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+  color: white;
+}
+
+.mobile-account-links {
+  margin: 30px 0;
+}
+
+.mobile-account-link {
+  display: block;
+  padding: 14px 0;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #444;
+  transition: color 0.3s;
+}
+
+.mobile-account-link:hover {
+  color: #ff5000;
+}
+
+.mobile-account-link:last-child {
+  border-bottom: none;
+}

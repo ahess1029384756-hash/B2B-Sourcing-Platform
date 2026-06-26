@@ -1,0 +1,22 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0052cc 0%, #00aaff 100%);
+  display: flex;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.register-card {
+  border-radius: 20px !important;
+  overflow: hidden;
+}
+
+.submit-btn {
+  background: #ff5000 !important;
+  font-weight: bold !important;
+  text-transform: none !important;
+}
+
+.submit-btn:hover {
+  background: #e64500 !important;
+}
