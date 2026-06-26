@@ -1,0 +1,1 @@
+import{M as e,N as t}from"./Button-BDjp0Yk6.js";function n(e){return t(`MuiListItemText`,e)}var r=e(`MuiListItemText`,[`root`,`multiline`,`dense`,`inset`,`primary`,`secondary`]);export{r as n,n as t};
